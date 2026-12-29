@@ -165,7 +165,7 @@ export ANTHROPIC_API_KEY="..."     # macOS / Linux
 
 <div align="center">
 
-**Yehudit Pollock & Rivky Peretz**
+**RIVKA PERETZ**
 
 *The company and all its data are fictional and were created for this exercise.*
 
